@@ -16,6 +16,9 @@ Screenshots used in game are from SCP: Secret Labolatory same as music.
 - Buildings adding safety or decreasing dissatisfaction
 - Center Research Lab
 - More Upgrades
+- Bug Fixes
+- Facility Research Branch
+
 ... and more!
 
 Version to Mac and Linux coming soon!
