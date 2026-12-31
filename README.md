@@ -1,6 +1,7 @@
 # SCP Foundation Manager
 
-Game About Managing SCP Foundation Site as Site Director
+Game About Managing SCP Foundation Site as Site Director.
+
 Game is Created by Fhilido and it's based on [SCP](https://scp-wiki.wikidot.com/).
 
 Screenshots used in game are from SCP: Secret Labolatory same as music.
